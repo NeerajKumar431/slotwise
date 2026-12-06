@@ -31,3 +31,23 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local config and secrets ###
+application-local.yml
+application-*.local.yml
+.env
+.env.*
+*.pem
+*.key
+*.jks
+
+### Logs ###
+*.log
+logs/
+
+### Frontend (for later) ###
+node_modules/
+
+### OS ###
+.DS_Store
+Thumbs.db

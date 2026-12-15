@@ -33,8 +33,8 @@ build/
 .vscode/
 
 ### Local config and secrets ###
-application-local.yml
-application-*.local.yml
+application-local.properties
+application-*.local.properties
 .env
 .env.*
 *.pem

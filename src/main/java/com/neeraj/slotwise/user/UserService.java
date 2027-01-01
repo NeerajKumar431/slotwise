@@ -1,6 +1,5 @@
 package com.neeraj.slotwise.user;
 
-import com.neeraj.slotwise.auth.UserResponse;
 import com.neeraj.slotwise.common.exception.ResourceNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

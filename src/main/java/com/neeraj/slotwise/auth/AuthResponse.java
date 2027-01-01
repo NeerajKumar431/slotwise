@@ -1,5 +1,7 @@
 package com.neeraj.slotwise.auth;
 
+import com.neeraj.slotwise.user.UserResponse;
+
 public record AuthResponse(
         String accessToken,
         String tokenType,

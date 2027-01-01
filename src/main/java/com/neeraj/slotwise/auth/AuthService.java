@@ -7,6 +7,7 @@ import com.neeraj.slotwise.security.TokenService;
 import com.neeraj.slotwise.user.Role;
 import com.neeraj.slotwise.user.User;
 import com.neeraj.slotwise.user.UserRepository;
+import com.neeraj.slotwise.user.UserResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;

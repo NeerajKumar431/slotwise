@@ -1,7 +1,4 @@
-package com.neeraj.slotwise.auth;
-
-import com.neeraj.slotwise.user.Role;
-import com.neeraj.slotwise.user.User;
+package com.neeraj.slotwise.user;
 
 import java.time.LocalDateTime;
 
